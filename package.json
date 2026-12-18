@@ -1,0 +1,27 @@
+{
+  "name": "zod-veerswap-address-validator",
+  "version": "1.0.0",
+  "description": "Zod v4 schemas and refinements for multi-chain cryptocurrency address and memo/destination-tag validation.",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/guides/wrong-network",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naonao7k7k-cloud/zod-veerswap-address-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/naonao7k7k-cloud/zod-veerswap-address-validator/issues"
+  },
+  "keywords": [
+    "zod",
+    "zod-v4",
+    "validation",
+    "crypto",
+    "address",
+    "memo"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "peerDependencies": {
+    "zod": "^4.0.0"
+  }
+}
